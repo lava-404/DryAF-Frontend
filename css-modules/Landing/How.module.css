@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Anton&family=Audiowide&family=Bitcount+Grid+Double:wght@100..900&family=Black+Ops+One&family=Caveat:wght@400..700&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Gloock&family=IBM+Plex+Sans+Devanagari:wght@100;200;300;400;500;600;700&family=Iceland&family=Imprima&family=Inconsolata:wght@200..900&family=Instrument+Serif:ital@0;1&family=Julius+Sans+One&family=K2D:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Kalnia:wght@100..700&family=LXGW+Marker+Gothic&family=Lalezar&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libertinus+Mono&family=Lobster&family=M+PLUS+1+Code:wght@100..700&family=Matangi:wght@300..900&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prata&family=Rubik+Bubbles&family=Sacramento&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Anton&family=Audiowide&family=Bitcount+Grid+Double:wght@100..900&family=Black+Ops+One&family=Caveat:wght@400..700&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Gloock&family=IBM+Plex+Sans+Devanagari:wght@100;200;300;400;500;600;700&family=Iceland&family=Imprima&family=Inconsolata:wght@200..900&family=Instrument+Serif:ital@0;1&family=Julius+Sans+One&family=K2D:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Kalnia:wght@100..700&family=LXGW+Marker+Gothic&family=Lalezar&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libertinus+Mono&family=Lobster&family=M+PLUS+1+Code:wght@100..700&family=Matangi:wght@300..900&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prata&family=Rubik+Bubbles&family=Sacramento&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.heading{
+  font-size: 50px;
+  color: #005e80;;
+  margin-bottom: 2rem;
+  font-family: 'playfair display', sans-serif;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.features{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.feature{
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+  animation: floatUp 0.8s ease-out forwards;
+}
+.pic{
+  height: 400px;
+  width: 400px;
+}
+.featureInfo{
+  display: flex;
+  flex-direction: column;
+  row-gap: 2rem;
+}
+
+.title{
+  color:#005e80;
+  font-size: 25px;
+  font-family: 'playfair display', sans-serif;
+
+}
+
+.info{
+  color: #062978;
+  font-size: 20px;
+  font-family: 'playfair', sans-serif;
+  margin-left: 1rem
+}
+
+.title,.info{
+  width: 40rem;
+
+}
+
+.featuresSet1, .featuresSet2{
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+.mainHow{
+  overflow: auto;
+  margin-top: 8rem;
+  height: 80vh;
+}
+
+.featuresSet1 .feature:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.featuresSet1 .feature:nth-child(2) {
+  animation-delay: 0.6s;
+}
+.featuresSet2 .feature:nth-child(1) {
+  animation-delay: 1s;
+}
+.featuresSet2 .feature:nth-child(2) {
+  animation-delay: 1.4s;
+}
+.span1{
+  font-style: italic;
+  font-weight: 600;
+  color: #0096cc
+}
+
+@media (max-width: 768px) {
+  .features { padding: 0 1rem; }
+  .feature { flex-direction: column; gap: 1rem; text-align: center; }
+  .pic { width: 100%; height: auto; max-width: 320px; }
+  .title, .info { width: 100%; margin-left: 0; }
+  .title { font-size: 20px; }
+  .info { font-size: 16px; }
+  .mainHow { height: auto; margin-top: 4rem; }
+}

@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Anton&family=Audiowide&family=Bitcount+Grid+Double:wght@100..900&family=Black+Ops+One&family=Caveat:wght@400..700&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Gloock&family=IBM+Plex+Sans+Devanagari:wght@100;200;300;400;500;600;700&family=Iceland&family=Imprima&family=Inconsolata:wght@200..900&family=Instrument+Serif:ital@0;1&family=Julius+Sans+One&family=K2D:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Kalnia:wght@100..700&family=LXGW+Marker+Gothic&family=Lalezar&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libertinus+Mono&family=Lobster&family=M+PLUS+1+Code:wght@100..700&family=Matangi:wght@300..900&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prata&family=Rubik+Bubbles&family=Sacramento&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Anton&family=Audiowide&family=Bitcount+Grid+Double:wght@100..900&family=Black+Ops+One&family=Caveat:wght@400..700&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Gloock&family=IBM+Plex+Sans+Devanagari:wght@100;200;300;400;500;600;700&family=Iceland&family=Imprima&family=Inconsolata:wght@200..900&family=Instrument+Serif:ital@0;1&family=Julius+Sans+One&family=K2D:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Kalnia:wght@100..700&family=LXGW+Marker+Gothic&family=Lalezar&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libertinus+Mono&family=Lobster&family=M+PLUS+1+Code:wght@100..700&family=Matangi:wght@300..900&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prata&family=Rubik+Bubbles&family=Sacramento&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+.mainflex{
+  display: flex;
+  flex-direction: column;
+  gap: 10rem;
+  align-items: center;
+  justify-content: center;
+  
+}
+.tagline{
+  font-size: 30px;
+  font-family: 'playfair display', sans-serif;
+  color: #004D99;
+  text-align: center;
+  margin-top: 1rem;
+}
+.info{
+  font-size: 22px;
+  font-family: 'playfair', sans-serif;
+  color: #004D99;
+  text-align: center;
+
+  margin: 2rem 10rem 0 10rem
+  
+}
+.span{
+  font-style: italic
+}
+.drop{
+  height: 200px;
+  width: 200px;
+  position: relative;
+  left: 71rem;
+  top: 10rem;
+}
+.brandingMain{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  flex-direction: column
+}
+
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(100px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.brand {
+  font-size: 60px;
+  font-family: 'playfair display', sans-serif;
+  color:#005e80;
+  text-align: center;
+  animation: floatUp 1s ease-out forwards;
+  margin-top: 36vh;
+  width: 70vw;
+  font-weight: 600;
+}
+
+.tagline {
+  font-size: 30px;
+  font-family: 'playfair display', sans-serif;
+  color: #004D99;
+  text-align: center;
+  margin-top: 1rem;
+  animation: floatUp 1s ease-out forwards;
+  animation-delay: 0.3s;
+}
+
+.info {
+  font-size: 22px;
+  font-family: 'playfair', sans-serif;
+  color: #004D99;
+  text-align: center;
+  margin: 2rem 10rem 0 10rem;
+  animation: floatUp 1s ease-out forwards;
+  animation-delay: 0.6s;
+}
+
+.brand,
+.tagline,
+.info {
+  opacity: 0;
+}
+
+@media (max-width: 768px) {
+  .brandingMain { width: 100%; }
+  .mainflex { gap: 3rem; }
+  .brand { font-size: 36px; margin-top: 20vh; width: 90vw; }
+  .tagline { font-size: 20px; margin: 0.5rem 1rem 0; }
+  .info { font-size: 16px; margin: 1rem; }
+  .drop { display: none; }
+}

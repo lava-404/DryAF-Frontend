@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Anton&family=Audiowide&family=Bitcount+Grid+Double:wght@100..900&family=Black+Ops+One&family=Caveat:wght@400..700&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Gloock&family=IBM+Plex+Sans+Devanagari:wght@100;200;300;400;500;600;700&family=Iceland&family=Imprima&family=Inconsolata:wght@200..900&family=Instrument+Serif:ital@0;1&family=Julius+Sans+One&family=K2D:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Kalnia:wght@100..700&family=Karla:ital,wght@0,200..800;1,200..800&family=LXGW+Marker+Gothic&family=Lalezar&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libertinus+Mono&family=Lobster&family=M+PLUS+1+Code:wght@100..700&family=Matangi:wght@300..900&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prata&family=Rubik+Bubbles&family=Sacramento&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Anton&family=Audiowide&family=Bitcount+Grid+Double:wght@100..900&family=Black+Ops+One&family=Caveat:wght@400..700&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Gloock&family=IBM+Plex+Sans+Devanagari:wght@100;200;300;400;500;600;700&family=Iceland&family=Imprima&family=Inconsolata:wght@200..900&family=Instrument+Serif:ital@0;1&family=Julius+Sans+One&family=K2D:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Kalnia:wght@100..700&family=LXGW+Marker+Gothic&family=Lalezar&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libertinus+Mono&family=Lobster&family=M+PLUS+1+Code:wght@100..700&family=Matangi:wght@300..900&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prata&family=Rubik+Bubbles&family=Sacramento&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+.signup{
+  background-color: #D9D9D9;
+  padding: 5vw 4vw 5vw 4vw;
+  border: 1px solid #005580;;
+  display: flex;
+  gap: 5vw;
+  border-radius: 30px;
+  justify-content: center;
+  align-items: top;
+  color: #005580;
+  margin: 5vh 20vw 0 20vw;
+
+}
+.form{
+  box-shadow: rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  justify-content: center;
+  align-items: top;
+  padding: 1rem 1rem 1rem 0;
+  
+
+}
+
+.heading{
+  font-size: 40px;
+  font-family: 'playfair display', sans-serif;
+  text-align: center;
+}
+.img {
+  max-width: 100%;
+  height: auto;
+  display: block; /* removes extra space below the image */
+  border-radius: 30px;
+  border: 1px solid #005580;;
+}
+
+.image-wrapper {
+ 
+    width: 100%;
+    max-width: 500px; /* keep it a bit modest */
+    flex-shrink: 0; /* prevents image from squishing on small screens */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+}
+
+@media (max-width: 768px) {
+  .signup { flex-direction: column; padding: 1.5rem; gap: 1.5rem; margin: 2rem 1rem; }
+  .form { padding: 1rem; }
+  .image-wrapper { width: 100%; max-width: 100%; }
+  .heading { font-size: 24px; }
+  .img { width: 100%; height: auto; }
+  .button { width: 100%; }
+}
+
+.subForm{
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+
+}
+
+.button{
+  border: none;
+  padding: 0.5rem 2rem 0.5rem 2rem;
+  border-radius: 20px;
+  color: #005580;
+  font-family: 'karla', sans-serif;
+  font-weight: 600;
+  background-color: white;
+
+}
+.mail{
+  padding: 1rem 2rem 1rem 2rem;
+  border-radius: 30px;
+  border: none;
+  background-color: white;
+  text-align: center;
+}

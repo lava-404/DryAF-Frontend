@@ -1,0 +1,17 @@
+.main{
+  background-image: url('/assets/dryback5.png');
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover; /* Make sure it fills */
+  background-position: center center; /* Looks good on all devices */
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .main { padding: 2rem 1rem; }
+}

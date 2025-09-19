@@ -1,0 +1,48 @@
+.main{
+  background-image: url('/assets/dryback5.png');
+  background-position: 80% 0;
+  background-size: cover;
+  height: 80vh;
+  width: 100vw;
+}
+
+*{
+
+  margin: 0;
+  padding: 0;
+}
+.main2{
+  background-image: url('/assets/dryback3.jpg');
+  background-position: top;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+
+}
+
+.superMain{
+
+  background-image: url('/assets/dryback5.png');
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover; /* Make sure it fills */
+  background-position: center center; /* Looks good on all devices */
+  width: 100vw;
+  min-height: 100%; /* Cover entire content height */
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+
+}
+
+@media (max-width: 768px) {
+  .main { height: 60vh; background-position: center; }
+  .main2 { height: auto; min-height: 60vh; background-position: center; }
+  .superMain { background-attachment: scroll; min-height: 100vh; padding: 2rem 1rem; }
+}

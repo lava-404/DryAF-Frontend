@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Anton&family=Audiowide&family=Bitcount+Grid+Double:wght@100..900&family=Black+Ops+One&family=Caveat:wght@400..700&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Gloock&family=IBM+Plex+Sans+Devanagari:wght@100;200;300;400;500;600;700&family=Iceland&family=Imprima&family=Inconsolata:wght@200..900&family=Instrument+Serif:ital@0;1&family=Julius+Sans+One&family=K2D:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Kalnia:wght@100..700&family=Karla:ital,wght@0,200..800;1,200..800&family=LXGW+Marker+Gothic&family=Lalezar&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libertinus+Mono&family=Lobster&family=M+PLUS+1+Code:wght@100..700&family=Matangi:wght@300..900&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prata&family=Rubik+Bubbles&family=Sacramento&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Anton&family=Audiowide&family=Bitcount+Grid+Double:wght@100..900&family=Black+Ops+One&family=Caveat:wght@400..700&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Gloock&family=IBM+Plex+Sans+Devanagari:wght@100;200;300;400;500;600;700&family=Iceland&family=Imprima&family=Inconsolata:wght@200..900&family=Instrument+Serif:ital@0;1&family=Julius+Sans+One&family=K2D:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&family=Kalnia:wght@100..700&family=Karla:ital,wght@0,200..800;1,200..800&family=LXGW+Marker+Gothic&family=Lalezar&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libertinus+Mono&family=Lobster&family=M+PLUS+1+Code:wght@100..700&family=Matangi:wght@300..900&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prata&family=Rubik+Bubbles&family=Sacramento&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+@keyframes floatInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes floatInUp {
+  from {
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.cards{
+  display: flex;
+  gap: 10rem;
+  margin-top: 5rem;
+  margin-bottom: 20rem;
+  font-family: 'karla', sans-serif;
+  align-items: center;
+}
+.card{
+
+  border-radius: 40px;
+  background-color: #005e80;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  gap: 40px;
+  padding: 5rem 2rem 5rem 2rem;
+  animation-name: floatInLeft;
+  animation-duration: 1s;
+  animation-timing-function: ease-out;
+  animation-fill-mode: both;
+  animation-delay: 0.2s;
+
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+}
+
+.sec1{
+  display: flex;
+  gap: 20px;
+  border-bottom: 0.5px solid white;
+  align-items: center;
+  padding: 0 1rem 1rem 1rem
+}
+.subsec{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.days{
+  display: flex;
+  FONT-SIZE: 22px;
+  justify-content: center;
+  align-items: center;
+  gap: 5px
+}
+.days1{
+  font-size: 18px;
+  margin-top: 3px;
+}
+
+.sec2{
+  display: flex;
+  gap: 5px;
+}
+
+.streakSet{
+  display: flex;
+  flex-direction: column;
+  row-gap: 15px;
+}
+
+.sec3{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.percent{
+  display: flex;
+  justify-content: space-between;
+}
+.numdone{
+  font-size: 28px
+}
+.slash, .percentComp{
+  font-size: 18px
+}
+.streak{
+  width: 2.5rem;
+  height: 3rem;
+}
+.circle{
+  width: 80%;
+  height: 80%;
+}
+.hori{
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  color: white;
+}
+
+.card1,.card2{
+  border-radius: 40px;
+  background-color: #005e80;
+  padding: 1rem 2rem 1rem 2rem;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  animation-name: floatInUp;
+  animation-duration: 1s;
+  animation-timing-function: ease-out;
+  animation-fill-mode: both;
+  animation-delay: 0.6s;
+
+  animation-timeline: view();
+  animation-range: entry 0% cover 30%;
+
+  
+}
+
+.cutie{
+  width: 3rem;
+  height: 3rem;
+}
+
+.heading{
+  font-size: 70px;
+  color: #004466;
+  font-family: 'playfair display', sans-serif;
+  margin-top: 4rem;
+}
+.consistent{
+  font-style: italic;
+  color: #006699;
+  font-weight: 600;
+  
+}
+
+@media (max-width: 768px) {
+  .cards { flex-direction: column; gap: 1.5rem; margin: 2rem 1rem 4rem; }
+  .card { padding: 2rem 1.5rem; gap: 20px; }
+  .hori { gap: 1.5rem; }
+  .heading { font-size: 36px; margin-top: 2rem; text-align: center; }
+  .cutie { width: 2.5rem; height: 2.5rem; }
+  .numdone { font-size: 22px; }
+  .slash, .percentComp { font-size: 16px; }
+  .days { font-size: 18px; }
+  .circle { width: 60%; height: 60%; }
+}
